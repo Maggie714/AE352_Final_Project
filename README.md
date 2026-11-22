@@ -1,1 +1,1 @@
-Propulsion Calculations are inside the .ipynb file and I made a battery draw function helper in the .py file. 
+Code for Drone is in the "352 Final Project" files whilst the propulsion code is found within "325_ProjectPropulsion" and "propulsionhelper"
