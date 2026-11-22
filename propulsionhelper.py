@@ -60,5 +60,5 @@ def powerUsage(thrust):
 
     #print("Battery Current Draw:" ,Ibatt ,"A")
 
-    results = [Ibatt,Imotor]
+    results = [Q, Ibatt,Imotor]
     return results
